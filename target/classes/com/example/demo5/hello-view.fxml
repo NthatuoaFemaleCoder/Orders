@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #6b3e26;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo5.HelloController">
+
+    <children>
+
+        <ImageView fx:id="logoImageView" fitHeight="90" fitWidth="90" layoutX="40.0" layoutY="26.0" preserveRatio="true" style="-fx-background-color: white; -fx-background-radius: 50; -fx-padding: 10; -fx-effect: dropshadow(gaussian, black, 10, 0.5, 0, 2);">
+         <image>
+            <Image url="@../../../images/logo.jpg" />
+         </image></ImageView>
+
+        <Label layoutX="174.0" layoutY="26.0" style="-fx-text-fill: white; -fx-font-weight: bold;" text="WELCOME TO FOODY SPOT">
+            <font>
+                <Font size="18.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="91.0" layoutY="132.0" text="Username" />
+        <TextField fx:id="uUsername" layoutX="217.0" layoutY="119.0" promptText="Enter username" />
+
+        <Label layoutX="92.0" layoutY="162.0" text="Email" />
+        <TextField fx:id="eEmail" layoutX="217.0" layoutY="158.0" promptText="Enter email" />
+
+        <Label layoutX="93.0" layoutY="201.0" text="Password" />
+        <PasswordField fx:id="pPassword" layoutX="217.0" layoutY="197.0" promptText="Enter password" />
+
+        <Button fx:id="rRegister" layoutX="174.0" layoutY="271.0" onAction="#handleRegister" style="-fx-background-radius: 15;" text="Register" />
+        <Button fx:id="lLogIn" layoutX="343.0" layoutY="271.0" onAction="#handleLogin" style="-fx-background-radius: 15;" text="LogIn" />
+    </children>
+</Pane>

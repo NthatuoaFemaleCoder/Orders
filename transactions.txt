@@ -1,0 +1,58 @@
+
+-----------------------------
+Transaction Time: 03/14/2026 13:54:41
+Dinner: Rice+Chicken, 
+Dessert: 
+Drink: Juice
+Total: 90.0
+Paid: 190
+Change: 100.0
+-----------------------------
+Transaction Time: 03/14/2026 14:37:03
+Dinner: Rice+Beef, Rice+Chicken, 
+Dessert: Chocolate Cake, 
+Drink: Fanta
+Total: 210.0
+Paid: 400
+Change: 190.0
+-----------------------------
+Transaction Time: 03/15/2026 14:54:58
+Dinner: 
+Dessert: Chocolate Cake, 
+Drink: None
+Total: 40.0
+Paid: 50
+Change: 10.0
+-----------------------------
+Transaction Time: 03/15/2026 15:01:22
+Dinner: Rice+Chicken, 
+Dessert: Chocolate Cake, 
+Drink: Water
+Total: 130.0
+Paid: 5000
+Change: 4870.0
+-----------------------------
+Transaction Time: 03/15/2026 15:20:49
+Dinner: Rice+Chicken, 
+Dessert: Custard+Jelly, 
+Drink: Fanta
+Total: 120.0
+Paid: 5666
+Change: 5546.0
+-----------------------------
+Transaction Time: 03/15/2026 15:30:05
+Dinner: Rice+Chicken, 
+Dessert: Chocolate Cake, 
+Drink: Water
+Total: 130.0
+Paid: 3000
+Change: 2870.0
+-----------------------------
+Transaction Time: 03/15/2026 17:08:52
+Dinner: Rice+Chicken, Macaroni+Beef, 
+Dessert: Chocolate Cake, 
+Drink: Water
+Total: 205.0
+Paid: 500
+Change: 295.0
+-----------------------------
